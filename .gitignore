@@ -1,0 +1,22 @@
+# Build outputs
+*.exe
+*.o
+*.obj
+*.out
+*.elf
+*.hex
+*.bin
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude local settings
+.claude/settings.local.json
